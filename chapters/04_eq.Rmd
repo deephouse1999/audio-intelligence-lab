@@ -1,0 +1,25 @@
+---
+title: "Chapter 4. EQ"
+output: html_document
+---
+
+# Objective
+
+Low, Mid, High의 역할을 이해하고 DJ 전환에서 EQ를 어떻게 쓸지 정리한다.
+
+# What is EQ?
+
+# Low / Mid / High
+
+# Kick and Bass
+
+# Low Cut vs Fade Out
+
+# High Pass Filter
+
+# DJ transition use case
+
+# Practice log
+
+| Date | Track A | Track B | EQ action | Result | Memo |
+|---|---|---|---|---|---|

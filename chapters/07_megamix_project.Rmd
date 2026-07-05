@@ -1,0 +1,19 @@
+---
+title: "Chapter 7. Megamix Project"
+output: html_document
+---
+
+# Objective
+
+여러 곡의 핵심 구간을 짧게 연결하는 megamix 프로젝트를 설계한다.
+
+# Track list
+
+# Segment plan
+
+# Cue points
+
+# Transition map
+
+# Export checklist
+

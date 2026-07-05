@@ -1,0 +1,36 @@
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.aiff
+*.m4a
+
+# FL Studio project files and packaged projects
+*.flp
+*.zip
+
+# Render outputs
+flstudio/exports/*
+!flstudio/exports/README.md
+renders/
+/exports/
+
+# R temporary files
+.Rhistory
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+*.Rproj
+*_cache/
+/cache/
+*.utf8.md
+*.knit.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local scratch
+tmp/
+temp/

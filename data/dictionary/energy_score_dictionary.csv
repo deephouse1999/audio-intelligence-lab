@@ -1,0 +1,6 @@
+energy_score,label,definition
+1,Ambient,Very low energy
+2,Low,Low energy
+3,Normal,Medium energy
+4,High,High energy
+5,Peak,Maximum energy

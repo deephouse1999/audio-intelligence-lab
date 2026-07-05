@@ -1,0 +1,30 @@
+---
+title: "Chapter 2. Audio Editing"
+output: html_document
+---
+
+# Objective
+
+MP3 편집의 기본 동작을 익히고, 반복 가능한 연습 로그를 남긴다.
+
+# Cut
+
+# Copy
+
+# Paste
+
+# Delete
+
+# Duplicate
+
+# Loop
+
+# Consolidate
+
+# Practice log
+
+| Date | Track | Task | Result | Memo |
+|---|---|---|---|---|
+
+# Common mistakes
+

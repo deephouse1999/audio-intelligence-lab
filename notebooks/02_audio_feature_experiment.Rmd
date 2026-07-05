@@ -1,0 +1,16 @@
+---
+title: "Audio Feature Experiment"
+output: html_document
+---
+
+# Objective
+
+향후 오디오 특성 추출 실험을 위한 노트입니다. 현재 단계에서는 고급 DSP나 외부 디코딩 패키지를 사용하지 않습니다.
+
+# Planned features
+
+- BPM
+- RMS Energy
+- Peak Amplitude
+- Bass Energy
+- Chroma

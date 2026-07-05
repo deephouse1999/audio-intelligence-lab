@@ -1,0 +1,70 @@
+---
+title: "Chapter 1. FL Studio Workspace and Basic Terminology"
+output: html_document
+---
+
+# Learning objective
+
+FL Studio의 기본 작업 공간을 이해하고, MP3 편집과 DJ 믹싱 연습에 필요한 최소 용어를 익힌다.
+
+# Workspace overview
+
+FL Studio 작업은 주로 Browser, Playlist, Channel Rack, Mixer, Piano Roll 사이를 오가며 진행한다. 오디오 편집 중심 연습에서는 Playlist와 Mixer가 가장 중요하다.
+
+# Browser
+
+Browser는 파일과 플러그인을 찾는 공간이다. MP3 파일을 Playlist로 드래그해 연습을 시작할 수 있다.
+
+# Playlist
+
+Playlist는 오디오 클립을 시간 순서대로 배치하는 편곡 공간이다. 자르기, 반복, 페이드, 전환 구간 설계를 여기서 많이 한다.
+
+# Mixer
+
+Mixer는 각 소리의 볼륨, EQ, 이펙트를 조절하는 공간이다. DJ 전환 연습에서는 Low Cut, High Pass Filter, Crossfade 느낌을 확인할 때 중요하다.
+
+# Channel Rack
+
+Channel Rack은 악기, 샘플, 패턴의 출발점이다. 오디오 편집만 할 때는 Playlist보다 덜 자주 쓰지만 구조를 알아두면 좋다.
+
+# Piano Roll
+
+Piano Roll은 MIDI 음을 편집하는 공간이다. 현재 목표는 MP3 편집이므로 자세한 작곡 기능은 나중에 다룬다.
+
+# Key concept: Playlist Track is not Mixer Insert
+
+Playlist Track은 화면상의 배치 줄이고, Mixer Insert는 실제 소리 신호를 처리하는 채널이다. 둘은 자동으로 같은 번호가 아닐 수 있다. 오디오 클립이 어느 Mixer Insert로 라우팅되는지 확인하는 습관이 필요하다.
+
+# Basic shortcuts
+
+| Shortcut | Function |
+|---|---|
+| Space | 재생 / 정지 |
+| F5 | Playlist |
+| F6 | Channel Rack |
+| F7 | Piano Roll |
+| F9 | Mixer |
+| Alt + F8 | Browser |
+| Ctrl + Z | 실행 취소 |
+| Ctrl + B | 복제 |
+| C | Slice Tool |
+| P | Draw Tool |
+
+# Common mistakes
+
+- Playlist Track과 Mixer Insert를 같은 개념으로 착각한다.
+- 파형을 충분히 확대하지 않고 자른다.
+- loop 길이를 bar 기준으로 맞추지 않아 박자가 어긋난다.
+- export 파일을 Git에 올리려고 한다.
+
+# Mini project
+
+30초짜리 MP3 편집본을 만든다.
+
+1. MP3 파일 하나를 Playlist에 불러온다.
+2. intro를 자른다.
+3. 2-bar loop를 만든다.
+4. fade out을 추가한다.
+5. MP3로 export한다.
+
+결과물은 `flstudio/exports/`에 로컬로 보관하고 Git에는 올리지 않는다.

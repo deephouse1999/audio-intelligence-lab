@@ -1,0 +1,19 @@
+---
+title: "Chapter 5. Automation"
+output: html_document
+---
+
+# Objective
+
+볼륨, 필터, 이펙트 값을 시간에 따라 변화시키는 automation의 기본을 익힌다.
+
+# Automation clip
+
+# Volume automation
+
+# Filter automation
+
+# Fade design
+
+# Practice log
+

@@ -1,0 +1,26 @@
+---
+title: "Chapter 3. DJ Transition"
+output: html_document
+---
+
+# Objective
+
+곡과 곡 사이를 자연스럽게 연결하기 위한 진입점, 탈출점, 페이드, 루프 전환을 연습한다.
+
+# Entry Point
+
+# Exit Point
+
+# Crossfade
+
+# Loop Transition
+
+# Fade In / Fade Out
+
+# Transition checklist
+
+- BPM이 크게 어긋나지 않는가?
+- 에너지 흐름이 자연스러운가?
+- 보컬이 겹쳐서 복잡해지지 않는가?
+- 저역이 충돌하지 않는가?
+- 다음 곡의 Hook이나 Drop이 잘 살아나는가?

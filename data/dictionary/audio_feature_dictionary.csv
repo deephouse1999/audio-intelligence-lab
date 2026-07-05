@@ -1,0 +1,13 @@
+feature_name,category,definition,dj_meaning,auto_extractable
+bpm,tempo,Beats per minute,Tempo matching,Y
+rms_energy,loudness,Average signal energy,Energy curve,Y
+peak_amplitude,loudness,Maximum amplitude,Detect loud hits,Y
+dynamic_range,loudness,Difference between quiet and loud parts,Build-up and impact,Y
+bass_energy,spectral,Low frequency energy,Kick and bass strength,Y
+spectral_centroid,spectral,Center of mass of spectrum,Brightness or sharpness,Y
+spectral_rolloff,spectral,Frequency below which most energy exists,Tonal brightness,Y
+zero_crossing_rate,timbre,Rate of sign changes in waveform,Aggressiveness or noisiness,Y
+mfcc,timbre,Mel-frequency cepstral coefficients,Timbre summary,Y
+chroma,harmony,12 pitch class energy,Key and harmony,Y
+crowd_score,human_rating,Manual crowd reaction score,Audience impact,N
+nostalgia_score,human_rating,Manual nostalgia score,Memory impact,N

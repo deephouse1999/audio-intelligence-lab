@@ -1,0 +1,19 @@
+---
+title: "Chapter 6. DJ Mixing"
+output: html_document
+---
+
+# Objective
+
+곡 구조, BPM, 에너지, EQ를 함께 고려해 짧은 DJ mix를 설계한다.
+
+# Track selection
+
+# BPM matching
+
+# Energy flow
+
+# Transition order
+
+# Mix note template
+
